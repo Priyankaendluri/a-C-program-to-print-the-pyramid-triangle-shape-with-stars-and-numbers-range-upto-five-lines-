@@ -1,0 +1,1 @@
+# a-C-program-to-print-the-pyramid-triangle-shape-with-stars-and-numbers-range-upto-five-lines-
